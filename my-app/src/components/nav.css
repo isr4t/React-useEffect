@@ -1,0 +1,22 @@
+*{
+    margin: 0; 
+    padding: 0;
+    
+}
+
+
+nav{
+    background-color:beige;
+    color: rgb(28, 27, 27);
+    padding: 20px;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    gap: 100px;
+    list-style-type: none;
+    align-items: center;
+}
+
